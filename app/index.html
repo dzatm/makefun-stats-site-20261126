@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nusantara in Numbers — National Statistics of Indonesia</title>
+<meta name="description" content="Indonesia's national statistics portal: population, economy, provinces, education, health and environment, with charts and downloadable-style tables.">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230f766e'/%3E%3Crect x='7' y='17' width='4' height='8' fill='white'/%3E%3Crect x='14' y='11' width='4' height='14' fill='%23fbbf24'/%3E%3Crect x='21' y='6' width='4' height='19' fill='white'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap header-row">
+    <a class="brand" href="#/">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0f766e"/><rect x="7" y="17" width="4" height="8" fill="#fff"/><rect x="14" y="11" width="4" height="14" fill="#fbbf24"/><rect x="21" y="6" width="4" height="19" fill="#fff"/></svg>
+      <span class="brand-text"><strong>Nusantara in Numbers</strong><small>National Statistics of Indonesia</small></span>
+    </a>
+    <form class="search" id="site-search" role="search">
+      <label class="sr-only" for="search-input">Search indicators and provinces</label>
+      <input id="search-input" type="search" placeholder="Search indicators, provinces…" autocomplete="off">
+      <button type="submit">Search</button>
+    </form>
+  </div>
+  <nav class="main-nav" aria-label="Sections">
+    <div class="wrap nav-row" id="nav-row">
+      <a href="#/" data-route="overview">Overview</a>
+      <a href="#/population" data-route="population">Population</a>
+      <a href="#/economy" data-route="economy">Economy</a>
+      <a href="#/regions" data-route="regions">Provinces</a>
+      <a href="#/social" data-route="social">Education &amp; Health</a>
+      <a href="#/environment" data-route="environment">Environment</a>
+      <a href="#/about" data-route="about">About &amp; Sources</a>
+    </div>
+  </nav>
+</header>
+
+<main id="app" class="wrap" tabindex="-1"></main>
+
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div>
+      <strong>Nusantara in Numbers</strong>
+      <p>An independent statistics portal presenting Indonesia's published national figures. Every number on this site names its reference year; the <a href="#/about">About &amp; Sources</a> page lists where each series comes from.</p>
+    </div>
+    <div>
+      <strong>Sections</strong>
+      <ul>
+        <li><a href="#/population">Population</a></li>
+        <li><a href="#/economy">Economy</a></li>
+        <li><a href="#/regions">Provinces</a></li>
+        <li><a href="#/social">Education &amp; Health</a></li>
+        <li><a href="#/environment">Environment</a></li>
+      </ul>
+    </div>
+    <div>
+      <strong>Reading the data</strong>
+      <p>Figures are the latest published values available when this portal was compiled. Census counts, survey estimates and administrative records can differ slightly between releases; revisions are normal in official statistics.</p>
+    </div>
+  </div>
+  <div class="wrap footer-base">Nusantara in Numbers · Data as published through November 2026 · Works fully offline from its own files.</div>
+</footer>
+
+<script type="module" src="main.js"></script>
+</body>
+</html>
