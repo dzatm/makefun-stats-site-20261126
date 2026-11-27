@@ -54,11 +54,11 @@ function overviewPage() {
   <h2 class="section-title">The country at a glance</h2>
   <div class="grid two">
     ${card('Population, 1961–2024', 'Millions of people. Growth has slowed from 2.3% a year in the 1970s to 0.82% today.',
-      lineChart(POP_TREND, { area: true, unit: ' M' }), 'BPS censuses and intercensal estimates')}
+      lineChart(POP_TREND, { area: true, unit: ' M', height: 195 }), 'BPS censuses and intercensal estimates')}
+    ${card('Economic growth', 'Real GDP growth, percent per year. The 2020 dip is the pandemic year.',
+      barChart(GDP_GROWTH.map(([y, v]) => [String(y), v]), { unit: '%', height: 195 }), 'BPS national accounts')}
     ${card('Age structure, 2024', 'Millions per five-year age band. A wide working-age middle is the demographic bonus.',
       pyramidChart(PYRAMID), 'BPS population projections')}
-    ${card('Economic growth', 'Real GDP growth, percent per year. The 2020 dip is the pandemic year.',
-      barChart(GDP_GROWTH.map(([y, v]) => [String(y), v]), { unit: '%' }), 'BPS national accounts')}
     ${card('Most populous provinces', 'Millions of residents, 2024. Six of the eight largest are on Java.',
       hbarChart(topProvinces, { unit: ' M', labelWidth: 130 }), 'BPS provincial estimates')}
   </div>
@@ -105,13 +105,13 @@ function economyPage() {
   <h2 class="section-title">Growth, prices and work</h2>
   <div class="grid two">
     ${card('Real GDP growth', 'Percent per year. 2020 is the pandemic contraction; the rebound since has been steady.',
-      barChart(GDP_GROWTH.map(([y, v]) => [String(y), v]), { unit: '%' }), 'BPS national accounts')}
+      barChart(GDP_GROWTH.map(([y, v]) => [String(y), v]), { unit: '%', height: 195 }), 'BPS national accounts')}
     ${card('Inflation', 'Consumer prices, December year-on-year. The 2022 spike followed global energy prices and a fuel-price adjustment.',
-      lineChart(INFLATION, { unit: '%', color: '#d97706', fromZero: false }), 'BPS consumer price index')}
+      lineChart(INFLATION, { unit: '%', color: '#d97706', fromZero: false, height: 195 }), 'BPS consumer price index')}
     ${card('Open unemployment', 'Percent of the labour force, August each year. 2024 is the lowest rate since 1997.',
-      lineChart(UNEMPLOYMENT, { unit: '%', color: '#7c3aed', fromZero: false }), 'BPS labour force survey (Sakernas)')}
+      lineChart(UNEMPLOYMENT, { unit: '%', color: '#7c3aed', fromZero: false, height: 195 }), 'BPS labour force survey (Sakernas)')}
     ${card('Poverty rate', 'Percent of people below the national poverty line, March each year.',
-      lineChart(POVERTY, { unit: '%', color: '#db2777', fromZero: false }), 'BPS socioeconomic survey (Susenas)')}
+      lineChart(POVERTY, { unit: '%', color: '#db2777', fromZero: false, height: 195 }), 'BPS socioeconomic survey (Susenas)')}
   </div>
   <h2 class="section-title">What the economy makes and trades</h2>
   <div class="grid two">
